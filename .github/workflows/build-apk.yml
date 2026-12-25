@@ -23,7 +23,10 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
         with:
-          packages: platform-tools, platforms;android-35, build-tools;35.0.0
+          packages: |
+            platform-tools
+            platforms;android-35
+            build-tools;35.0.0
 
       - name: Extract Android project
         run: unzip -o MyAL2027_Android_Project_v2.zip -d "$GITHUB_WORKSPACE/source"
